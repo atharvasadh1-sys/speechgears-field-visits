@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.env.local
+
+# Do not upload private environment credentials
+.env
+.env.*
+!.env.example
+
+# Dependencies and build files
+node_modules/
+dist/
